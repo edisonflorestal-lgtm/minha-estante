@@ -1,0 +1,26 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+.cache/
+
+# Arquivos locais da aplicação
+*.local
+.env
+.env.*
+
+# Backups pessoais exportados pelo aplicativo
+*-backup.json
+estante-backup.json
+
+# Relatórios temporários
+*.log
